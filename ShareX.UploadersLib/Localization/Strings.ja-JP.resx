@@ -976,9 +976,6 @@
   <data name="FileDestination_YouTube" xml:space="preserve">
     <value>YouTube</value>
   </data>
-  <data name="FileSonic_Get_upload_URL_failed" xml:space="preserve">
-    <value>アップロード URL を取得できませんでした。</value>
-  </data>
   <data name="GoogleDrive_My_drive" xml:space="preserve">
     <value>マイドライブ</value>
   </data>

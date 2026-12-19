@@ -976,9 +976,6 @@
   <data name="FileDestination_YouTube" xml:space="preserve">
     <value>YouTube</value>
   </data>
-  <data name="FileSonic_Get_upload_URL_failed" xml:space="preserve">
-    <value>获取上传 URL 失败。</value>
-  </data>
   <data name="GoogleDrive_My_drive" xml:space="preserve">
     <value>我的云端硬盘</value>
   </data>

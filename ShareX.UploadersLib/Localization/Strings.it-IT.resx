@@ -976,9 +976,6 @@
   <data name="FileDestination_YouTube" xml:space="preserve">
     <value>YouTube</value>
   </data>
-  <data name="FileSonic_Get_upload_URL_failed" xml:space="preserve">
-    <value>Impossibile ottenere l’URL di caricamento.</value>
-  </data>
   <data name="GoogleDrive_My_drive" xml:space="preserve">
     <value>Il mio Drive</value>
   </data>

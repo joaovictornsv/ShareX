@@ -635,8 +635,6 @@ namespace ShareX.UploadersLib.Localization
 
         public static string FileDestination_YouTube => ResourceManager.GetString("FileDestination_YouTube", resourceCulture) ?? string.Empty;
 
-        public static string FileSonic_Get_upload_URL_failed => ResourceManager.GetString("FileSonic_Get_upload_URL_failed", resourceCulture) ?? string.Empty;
-
         public static string FTPProtocol_FTP => ResourceManager.GetString("FTPProtocol_FTP", resourceCulture) ?? string.Empty;
 
         public static string FTPProtocol_FTPS => ResourceManager.GetString("FTPProtocol_FTPS", resourceCulture) ?? string.Empty;
