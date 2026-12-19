@@ -111,7 +111,7 @@ namespace ShareX.UploadersLib.TextUploaders
 
                 if (!string.IsNullOrEmpty(Settings.UserKey))
                 {
-                    args.Add("api_user_key", Settings.UserKey); // this paramater is part of the login system
+                    args.Add("api_user_key", Settings.UserKey); // this parameter is part of the login system
                 }
 
                 ur.Response = await SendRequestMultiPartAsync("https://pastebin.com/api/api_post.php", args,

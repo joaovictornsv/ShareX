@@ -182,7 +182,7 @@ namespace ShareX.UploadersLib.ImageUploaders
         [Description("A description of the photo. May contain some limited HTML.")]
         public string Description { get; set; }
 
-        [Description("A space-seperated list of tags to apply to the photo.")]
+        [Description("A space-separated list of tags to apply to the photo.")]
         public string Tags { get; set; }
 
         [Description("Set to 0 for no, 1 for yes. Specifies who can view the photo.")]
